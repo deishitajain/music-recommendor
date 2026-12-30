@@ -1,27 +1,9 @@
-# music-recommendor
-Vibe Matcher is a simple and interactive web app that recommends songs based on your current mood.
+# Vibe Matcher
 
-## Features
+Tap how you feel on a map of energy and mood, and get the five closest songs.
 
-- Select from 7 different moods: Happy, Sad, Chill, Energetic, Relax, Workout, and Slow.
-- Dynamic background color changes based on the selected mood.
-- Each mood displays 5 recommended songs with clickable links to listen.
-- Clean and responsive design with easy-to-use buttons.
+Every song is a point: how energetic it is, and how happy it sounds. Your tap is a point too. The app measures the straight-line distance from your point to every song and shows the nearest five, which is the k-nearest-neighbours idea with k = 5.
 
-## How to Use
+The first version had seven mood buttons with a fixed list behind each one. A map can answer "calm but a bit sad", which a button couldn't.
 
-1. Open `index.html` in your browser.
-2. Click on a mood button.
-3. See and listen to songs that match your mood.
-
-## Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-
-## Future Improvements
-
-- Add more moods and songs.
-- Integrate APIs for live music streaming.
-- Add user authentication and personalized playlists.
+Open `index.html` in a browser to run it. The songs are in `songs.js`. Their positions are rough guesses, so move any you disagree with.
